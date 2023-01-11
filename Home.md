@@ -4,6 +4,8 @@
 
 ### All Journals:
 
+[[Plagiarism Journal]]
+
 [[Set-up]]
 
 [[General Course Prep]]
