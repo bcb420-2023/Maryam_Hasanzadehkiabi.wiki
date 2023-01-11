@@ -1,22 +1,26 @@
-Welcome to Maryam_Hasanzadehkiabi wiki!
+# Welcome to Maryam_Hasanzadehkiabi wiki!
 
 Hi, I'm a student in the Bioinformatics and Computational Biology Specialist and Genetics Major at UofT. You can contact me via email, at [maryam.hasanzadehkiabi@mail.utoronto.ca](mailto:maryam.hasanzadehkiabi@mail.utoronto.ca)
 
+<hr>
+
 ### All Journals:
 
-* [[Plagiarism Journal]]
+* [Plagiarism Journal](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Plagiarism)
 
-* [[Set-up]]
+* [Insights!](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Insights!)
 
-* [[General Course Prep]]
+* [Set-up](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Set-up): Initial Course Set-up
 
-* [[R Basics]]  
+* [General Course Prep](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/GeneralCoursePrep)
 
-* [[Bioinfo Basics]]
+* [R Basics](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/RBasics)
 
-* [[Assignment 1]]
+* [Bioinfo Basics](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/BioinfoBasics)
 
-* [[Assignment 2]]
+* [[Assignment 1]](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Assignment1)
 
-* [[Assignment 3]]
+* [[Assignment 2]](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Assignment2)
+
+* [[Assignment 3]](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Assignment3)
 
