@@ -2,11 +2,19 @@
 
 ####  Hi, I'm a student in the Bioinformatics and Computational Biology Specialist and Genetics Major at UofT. You can contact me via email, at [maryam.hasanzadehkiabi@mail.utoronto.ca](mailto:maryam.hasanzadehkiabi@mail.utoronto.ca)
 
-### my notes
+### All Journals:
 
-[[Unit 1]]
+[[Set-up]]
 
-[[Unit 2]]  
+[[General Course Prep]]
 
-[[R specific]]
-[[Docker]] 
+[[R Basics]]  
+
+[[Bioinfo Basics]]
+
+[[Assignment 1]]
+
+[[Assignment 2]]
+
+[[Assignment 3]]
+
