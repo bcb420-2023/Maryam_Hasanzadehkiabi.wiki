@@ -4,19 +4,19 @@ Hi, I'm a student in the Bioinformatics and Computational Biology Specialist and
 
 ### All Journals:
 
-[[Plagiarism Journal]]
+* [[Plagiarism Journal]]
 
-[[Set-up]]
+* [[Set-up]]
 
-[[General Course Prep]]
+* [[General Course Prep]]
 
-[[R Basics]]  
+* [[R Basics]]  
 
-[[Bioinfo Basics]]
+* [[Bioinfo Basics]]
 
-[[Assignment 1]]
+* [[Assignment 1]]
 
-[[Assignment 2]]
+* [[Assignment 2]]
 
-[[Assignment 3]]
+* [[Assignment 3]]
 
