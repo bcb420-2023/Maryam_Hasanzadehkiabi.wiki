@@ -1,5 +1,4 @@
-# Welcome to t
-he Maryam_Hasanzadehkiabi wiki!
+# Welcome to the Maryam_Hasanzadehkiabi wiki!
 
 #####  Hi, my name is Maryam. I am studying Bioinformatics Specialist and Genetics Major and
 
