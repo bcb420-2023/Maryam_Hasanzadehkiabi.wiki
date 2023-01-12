@@ -3,12 +3,11 @@
 
 ## Objective
 
+Estimated time: 
 
-### Estimated time: 
+Actual time: 
 
-### Actual time: 
-
-##Procedure
+## Procedure
 
 
 ## Results
@@ -20,6 +19,7 @@
 
 ### Next Steps
 
+<hr>
 
 References
 
@@ -28,3 +28,4 @@ Isserlin, R. (2020). BCB420 - Computational System Biology. Github.Io. https://b
 Steipe, B. (2022). R Basics. Github.Io. https://bcb420-2023.github.io/R_basics/
 This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License.
 
+<hr>
