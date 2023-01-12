@@ -12,17 +12,18 @@ Hi, I'm a student in the Bioinformatics and Computational Biology Specialist and
 
 * [Set-up](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Set-up): Initial Course Set-up
 
-* [General Course Prep](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/GeneralCoursePrep)
+* [General Course Prep](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/General-Course-Prep)
 
-* [R Basics](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/RBasics)
+* [R Basics](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/R-Basics)
 
-* [Bioinfo Basics](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/BioinfoBasics)
+* [Bioinfo Basics](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Bioinfo-Basics)
 
-* [Assignment 1](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Assignment1)
+* [Assignment 1](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Assignment-1)
 
-* [Assignment 2](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Assignment2)
+* [Assignment 2](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Assignment-2)
 
-* [Assignment 3](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Assignment3)
+* [Assignment 3](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Assignment-3)
+
 
 
 
