@@ -1,24 +1,24 @@
-All things about Assignment 1
+# All things about Assignment 1
 
 
-Objective
+## Objective
 
 
-Estimated time: 
+### Estimated time: 
 
-Actual time: 
+### Actual time: 
 
-Procedure
-
-
-Results
+##Procedure
 
 
+## Results
 
-Conclusions
 
 
-Next Steps
+## Conclusions
+
+
+### Next Steps
 
 
 References
