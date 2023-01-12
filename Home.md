@@ -22,6 +22,6 @@ Hi, I'm a student in the Bioinformatics and Computational Biology Specialist and
 
 * [Assignment 2](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Assignment-2)
 
-* [Assignment 3](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/2C-Assignment-3)
+* [Assignment 3](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Assignment-3)
 
 
