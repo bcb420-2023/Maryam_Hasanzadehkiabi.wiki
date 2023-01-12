@@ -10,7 +10,7 @@ Hi, I'm a student in the Bioinformatics and Computational Biology Specialist and
 
 * [Insights!](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Insights!)
 
-* [Set-up](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Set-up): Initial Course Set-up
+* [R and Docker Set-up](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/R-and-Docker--Set-up): Initial Set-up
 
 * [General Course Prep](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/General-Course-Prep)
 
