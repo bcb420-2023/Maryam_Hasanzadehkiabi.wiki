@@ -11,7 +11,7 @@ Actual Time: 3hrs
 
 Table of Contents
 
-[General Course Prep Unit 1: Chapter 1](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/General-Prep:-Chapter-1)
+[General Course Prep Unit 1: Chapter 1 & 2](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/General-Prep:-Chapter-1-&-2)
 
 
 ### Chapter 1 - About
