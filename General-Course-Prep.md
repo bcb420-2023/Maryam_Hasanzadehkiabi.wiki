@@ -1,5 +1,7 @@
 ## Notes on General Course Prep Unit 1
 
+***
+
 
 ## Objectives:
 * to learn basics of wiki (style, formatting, copyright, plagiarism prevention)
