@@ -1,13 +1,13 @@
 ## Notes on General Course Prep Unit/Basic Course Prep
 
 
-### Objectives:
+Objectives:
 * to learn basics of wiki (style, formatting, copyright, plagiarism prevention)
 * to set-up and start journaling
 * Data backup practices 
 * Access to additional resources 
 
-### Estimate Duration:
+Estimate Duration:
 Estimate Time: 2hrs
 Actual Time: 3hrs
 
