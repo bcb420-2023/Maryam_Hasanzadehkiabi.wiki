@@ -14,14 +14,17 @@ Actual Time: 3hrs
 ***
 
 ## Chapter 1 - About
+- original book created by Boris Steipe
 
 ## Chapter 2 - Wiki-editing
 
-objective: to learn basics of wiki (style, formatting, copyright)
-
-use wiki to keep a journal of work doing and what you're learning
-
-simple and easy to use
+- using wiki as a course journal to document progress, tasks, questions and important things to remember 
+- creating pages adding to correct category in own user page 
+- Task 1 completed!
+- wikitext is not same as HTML, but can use
+- wikitext uses CSS style 
+- examples of text formatting:
+* to "emphasize" use 2 ""
 
 ## Chapter 3 - course journal format
 
