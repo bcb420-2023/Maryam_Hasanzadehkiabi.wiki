@@ -10,6 +10,12 @@ Estimate Time: 2hrs
 Actual Time: 3hrs
 
 
+All Journals:
+
+[General Course Prep Unit 1: Chapter 1](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Plagiarism-Journal)
+
+[Insights!](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Insights!)
+
 ### Chapter 1 - About
 ### Chapter 2 - Wiki-editing
 - objective: to learn basics of wiki (style, formatting, copyright)
