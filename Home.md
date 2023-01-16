@@ -24,6 +24,3 @@ Hi, I'm a student in the Bioinformatics and Computational Biology Specialist and
 
 * [Assignment 3](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Assignment-3)
 
-
-
-
