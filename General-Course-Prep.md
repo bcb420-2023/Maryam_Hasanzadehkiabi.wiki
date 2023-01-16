@@ -38,8 +38,6 @@ Overview Header Objective Estimate duration document conclusions new tasks furth
 ## Chapter 9
 
 
-
-
 ***
 
 ### Works Cited
