@@ -24,7 +24,21 @@ Actual Time: 3hrs
 - wikitext is not same as HTML, but can use
 - wikitext uses CSS style 
 - examples of text formatting:
-* to "emphasize" use 2 ""
+    - to **emphasize** 
+    - to break line <br> use
+    - to link use [[link]]
+    - to line also can use [[name of link](The URL)]
+- templates
+    - if you enter {{lore}}
+- magic words
+    - _TOC_
+    - _NOTOC_
+- creating a new page just insert a new link 
+- namespaces 
+
+   
+
+ 
 
 ## Chapter 3 - course journal format
 
