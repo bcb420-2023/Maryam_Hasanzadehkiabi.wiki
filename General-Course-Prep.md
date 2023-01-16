@@ -9,12 +9,10 @@ Estimate Duration:
 Estimate Time: 2hrs
 Actual Time: 3hrs
 
+Table of Contents
 
-All Journals:
+[General Course Prep Unit 1: Chapter 1](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/General-Prep:-Chapter-1)
 
-[General Course Prep Unit 1: Chapter 1](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Plagiarism-Journal)
-
-[Insights!](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Insights!)
 
 ### Chapter 1 - About
 ### Chapter 2 - Wiki-editing
