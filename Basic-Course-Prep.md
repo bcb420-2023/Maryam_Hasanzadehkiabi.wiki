@@ -1,4 +1,4 @@
-## Notes on General Course Prep
+## Notes on General Course Prep Unit/Basic Course Prep
 
 
 ### Objectives:
