@@ -1,8 +1,24 @@
-### 1 About
-### 2 Wiki-editing
-* overview
+## Notes on General Course Prep Unit 1
+Objectives:
+* to learn basics of wiki (style, formatting, copyright, plagiarism prevention)
+* to set-up and start journaling
+* Data backup practices 
+* Access to additional resources 
 
-### 3 course journal format
+Estimate Duration:
+Estimate Time: 2hrs
+Actual Time: 3hrs
+
+
+### Chapter 1 - About
+### Chapter 2 - Wiki-editing
+- objective: to learn basics of wiki (style, formatting, copyright)
+
+
+- use wiki to keep a journal of work doing and what you're learning
+- simple and easy to use
+- 
+### Chapter 3 - course journal format
 * Overview
 * Header
 * Objective
