@@ -11,17 +11,9 @@ Actual Time: 3hrs
 
 Table of Contents
 
-[General Course Prep Unit 1: Chapter 1 & 2](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/General-Prep:-Chapter-1-&-2)
+* [General Course Prep Unit 1: Chapter 1 & 2](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/General-Prep:-Chapter-1-&-2)
 
 
-### Chapter 1 - About
-### Chapter 2 - Wiki-editing
-- objective: to learn basics of wiki (style, formatting, copyright)
-
-
-- use wiki to keep a journal of work doing and what you're learning
-- simple and easy to use
-- 
 ### Chapter 3 - course journal format
 * Overview
 * Header
