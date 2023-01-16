@@ -20,7 +20,7 @@ Actual Time: 3hrs
 
 - using wiki as a course journal to document progress, tasks, questions and important things to remember 
 - creating pages adding to correct category in own user page 
-- Task 1 completed!
+- 2.3 Task 1 completed!
 - wikitext is not same as HTML, but can use
 - wikitext uses CSS style 
 - examples of text formatting:
