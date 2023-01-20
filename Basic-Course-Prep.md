@@ -239,24 +239,19 @@ writeLines(mySIF, OUT)
 
 ## Chapter 4
 - Insights!
+    - this is a separate journal go to [Insights!](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Insights!)
     - self-reflecting
     - what was important?
     - important things I want to remember for next time
     - 4.3 task 3 finished 
-- Insights template:
-
-====<Insight Title>====
- 
-<context... >
-;<insight>
-:<date>
- 
-{{Vspace}}
+    
 
 
 ## Chapter 5
-- Plagiarism 
-
+- this is a separate journal go to [Plagiarism Journal](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Plagiarism-Journal)
+    - Full Disclosure Policy
+    - how to properly cite sources
+   
 ## Chapter 6
 
 ## Chapter 7
