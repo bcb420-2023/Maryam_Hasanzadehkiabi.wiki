@@ -16,6 +16,7 @@ Actual Time: 3hrs
 ## Chapter 1 - About
 - Original book created by Boris Steipe
 
+
 ## Chapter 2 - Wiki-editing
 
 - using wiki as a course journal to document progress, tasks, questions and important things to remember 
@@ -93,4 +94,6 @@ https://bcb420-2023.github.io/General_course_prep/
 
 https://bcb420-2023.github.io/R_basics/
 
-https://bcb420-2023.github.io/Bioinfo_Basics/index.html
+https://bcb420-2023.github.io/Bioinfo_Basics/
+
+Steipe, B. Modified: Isserlin, R. (2020-01-02) BCB420 - Computational System Biology. Retrieved 2023-01-08 from https://bcb420-2023.github.io/General_course_prep/plagiarism.html.
