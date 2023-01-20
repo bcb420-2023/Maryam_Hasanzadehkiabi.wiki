@@ -70,6 +70,13 @@ Actual Time: 3hrs
 - Procedure: write how you are completing the objective, what you are doing, steps taken 
     - write enough that you can later recreate what you were doing following these instructions and notes 
 - Results: record different data used, the link and changes that occurred. Record what is important for your future self to be able to reproduce the same results. 
+- conclusion: what does the results show? what does it mean?
+- next steps: what do you have to do next?
+- cross-references: cross reference to other pages in your wiki. 
+    - you can use "anchors" to link on a page 
+    - use <span id=“{some-label}”><\span> to anchor, and append #{some-label} 
+
+
 
 
 
