@@ -20,6 +20,9 @@ Hi, I'm a student in the Bioinformatics and Computational Biology Specialist and
 
 * [Bioinfo Basics](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Bioinfo-Basics)
 
+
+### Assignments:
+
 * [Assignment 1](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Assignment-1)
 
 * [Assignment 2](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Assignment-2)
