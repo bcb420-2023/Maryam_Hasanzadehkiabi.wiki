@@ -80,17 +80,13 @@ Actual Time: 3hrs
     - use compressed images: .gif , .jpg , .png , .jpeg  , .tiff
     - use 500 to 600 pixels wide for separation 
     - for stereo images use 6cm apart for points 
- 
+    - if asked to create images use stereo images always
+- to code:
+    - use GeSHi extension for coding always 
 
-Stereo images should have equivalent points displayed approximately 6cm apart.
-pixels (width x height).
-My notebook screen has a native display resolution of 1440 x 900 pixels/23.5 x 21 cm. Therefore a 6cm separation on my notebook corresponds to approximately 260 pixels. However on my desktop monitor, 260 pixels is 6.7 cm across. And on a high-resolution iPad display, at 227 ppi (pixels per inch), 260 pixels are just 2.9 cm across. If your assigment or learning unit ask you to prepare stero images: adjust your images so they are approximately at the right separation and are approximately 500 to 600 pixels wide. Also, scale your molecules so they fill the available window and - if you have depth cueing enabled - move them close to the front clipping plane so the molecule is not just a dim blob, lost in murky shadows.
-Considerations for print (manuscripts etc.) are slightly different: for print output you can specify the output resolution in dpi (dots per inch). A typical print resolution is about 300 dpi: 6 cm separation at 300dpi is about 700 pixels. Print images should therefore be about three times as large in width and height as screen images.
-images of molecules, always create stereo views.
-Emphasize residues that you are writing about with a contrasting colouring scheme.
-Add labels, where residue identities are not otherwise obvious.
-Turn off side-chains for residues that are not important.
-
+`for i in 1:10{
+  a = 1
+}`
 
 
 
