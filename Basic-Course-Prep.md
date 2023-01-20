@@ -35,8 +35,9 @@ Actual Time: 3hrs
     - use 3 tildes ~~~ to give username
     - use 4 tildes ~~~~ to give username and date/time
     - use 5 tildes ~~~~~ to give only date/time
-    - 
-
+    - you can use HTML codes for special characters: &gt, &lt, &amp, &deg 
+    - use <> to write in typewrite font: `Hello World!`
+    - to strike out a text use with <string>Hello World!</string>
 
 - templates
     - if you enter {{lore}}
