@@ -60,8 +60,8 @@ Actual Time: 3hrs
        ### Subsection 2
        #### Subsection 3
     - wiki makes a table of contents automatically 
-- to go back to previous version of page use Recent Changes special page: Special:Recentchanges
-
+- to go back to previous version of page: go to the page and top left click on revision
+- the user 
  
    
 
