@@ -63,12 +63,8 @@ Actual Time: 3hrs
 - use Namespaces to clearly specifiy different pages that follow the same pattern. For example if you have to use wiki for 2 courses you can determine which is for what by using [[User:/BCB420-Journal]], [[User:/BCB410-Journal]]. 
 
 
- 
-   
-
- 
-
-## Chapter 3 - course journal format
+## Chapter 3 - Course journal format
+- Header : header must have number (hard-code number so it doesn't change) 
 
 Overview Header Objective Estimate duration document conclusions new tasks further reading
 
