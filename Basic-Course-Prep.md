@@ -28,6 +28,16 @@ Actual Time: 3hrs
     - to break line <br> use
     - to link use [[link]]
     - to line also can use [[name of link](The URL)]
+    - use * for bulleted list
+    - use #1 for numbered list
+    - use ;term to write a term
+    - use :definition to define a term
+    - use 3 tildes ~~~ to give username
+    - use 4 tildes ~~~~ to give username and date/time
+    - use 5 tildes ~~~~~ to give only date/time
+    - 
+
+
 - templates
     - if you enter {{lore}}
 - magic words
