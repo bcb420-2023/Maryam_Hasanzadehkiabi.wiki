@@ -88,7 +88,10 @@ Overview Header Objective Estimate duration document conclusions new tasks furth
 ***
 
 ### Works Cited
-https://bcb420-2023.github.io/General_course_prep/wiki.html
+
+Steipe, B. Modified: Isserlin, R. (2020-01-02) BCB420 - Computational System Biology. Retrieved 2023-01-20 from:
+
+https://bcb420-2023.github.io/General_course_prep/wiki.html  
 
 https://bcb420-2023.github.io/General_course_prep/ 
 
@@ -96,4 +99,3 @@ https://bcb420-2023.github.io/R_basics/
 
 https://bcb420-2023.github.io/Bioinfo_Basics/
 
-Steipe, B. Modified: Isserlin, R. (2020-01-02) BCB420 - Computational System Biology. Retrieved 2023-01-08 from https://bcb420-2023.github.io/General_course_prep/plagiarism.html.
