@@ -7,7 +7,7 @@
 
 Time estimated: 1 h
 
-Time taken 1 h 
+Time taken: 1 h 
 
 Date started: 2023-01-20
 
@@ -16,9 +16,23 @@ Date completed: 2023-01-20
 
 ## Procedure
 
-**''If it’s not your own, new idea, it has a source.''**(1)
+**If its something I didn't come up with, must cite the source**
 
-**''All sources must be referenced.''**(1)
+**Don't forget to cite everything used and accessed**
+
+
+
+- in Wiki: use text tag
+- in R: comment the source
+- for image: URL + author + context
+- make sure the links are the original source
+- if copying code: URL where you got it + the author
+- use APA style 
+- if not sure what to source, ask 
+- you can't submit the work you did previously, you must cite it
+- you can't go manually change your results when the code doesn't work. Don't change the result from the code manually, because when you re-run that program and code the results will not change to the one you did manually. 
+
+
 
 ## Results
 
@@ -41,7 +55,9 @@ Isserlin, R. (2020). BCB420 - Computational System Biology. Github.Io. https://b
 
 Steipe, B. (2022). R Basics. Github.Io. https://bcb420-2023.github.io/R_basics/ This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License.
 
-1 - https://bcb420-2023.github.io/General_course_prep/plagiarism.html
+(1) https://bcb420-2023.github.io/General_course_prep/plagiarism.html
+
+Steipe, B. Modified: Isserlin, R. (2020-01-02) BCB420 - Computational System Biology: Chaper 5, Plagarism. Retrieved 2023-01-20 from https://bcb420-2023.github.io/General_course_prep/plagiarism.html.
 
 
 This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License.
