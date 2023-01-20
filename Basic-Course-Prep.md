@@ -14,7 +14,7 @@ Actual Time: 3hrs
 ***
 
 ## Chapter 1 - About
-- original book created by Boris Steipe
+- Original book created by Boris Steipe
 
 ## Chapter 2 - Wiki-editing
 
@@ -23,6 +23,10 @@ Actual Time: 3hrs
 - 2.3 Task 1 completed!
 - wikitext is not same as HTML, but can use
 - wikitext uses CSS style 
+- magic words
+    - _TOC_
+    - _NOTOC_
+- creating a new page just insert a new link on wiki
 - Wiki Editing Basics:
     - to **emphasize** 
     - to break line <br> use
@@ -49,20 +53,17 @@ Actual Time: 3hrs
     - you can add categories to a page 
     - you can create new categories using [[Category:BCB420-2023]]
     - do not add category tag
+- subsection:
+    - type subsection header and use =  to adjust size, more = makes it smaller example:
+       # Header
+       ##  Subsection 1 
+       ### Subsection 2
+       #### Subsection 3
+    - wiki makes a table of contents automatically 
 
+ 
 
-
-
-
-
-
-- templates
-    - if you enter {{lore}}
-- magic words
-    - _TOC_
-    - _NOTOC_
-- creating a new page just insert a new link 
-- namespaces 
+insert a section header into an existing section. Header levels are defined by the number of “=” characters before and after the header text. Click on an edit link of this page to see example code. Once a page has more than two headings, the Wiki automatically creates a table of contents. You can adjust the position of the table of contents by typing the “magic word” _TOC_ somewhere on your page (Note: double underscore), you can also suppress having a table of contents created with _NOTOC_.
 
    
 
