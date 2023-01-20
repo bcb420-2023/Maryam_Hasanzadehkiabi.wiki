@@ -5,7 +5,14 @@
     - Learn about the Full Disclosure Policy
     - how to avoid plagiarism
 
-## Time estimated: 1 h; taken 1 h; date started: 2023-01-20; date completed: 2023-01-20
+Time estimated: 1 h
+
+Time taken 1 h 
+
+Date started: 2023-01-20
+
+Date completed: 2023-01-20
+
 
 ## Procedure
 
