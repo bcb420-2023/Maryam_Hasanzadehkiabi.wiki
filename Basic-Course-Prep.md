@@ -89,6 +89,8 @@ Overview Header Objective Estimate duration document conclusions new tasks furth
 ### Works Cited
 https://bcb420-2023.github.io/General_course_prep/wiki.html
 
+https://bcb420-2023.github.io/General_course_prep/ 
+
 https://bcb420-2023.github.io/R_basics/
 
 https://bcb420-2023.github.io/Bioinfo_Basics/index.html
