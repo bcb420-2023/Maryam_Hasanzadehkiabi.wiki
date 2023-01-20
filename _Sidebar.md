@@ -1,5 +1,6 @@
 
-# **Insights!**
+# **[Insights!](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Insights!)**
+
 
 # **Journals**
 - [Plagiarism](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Plagiarism-Journal)
