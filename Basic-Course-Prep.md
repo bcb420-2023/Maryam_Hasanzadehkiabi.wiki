@@ -62,9 +62,6 @@ Actual Time: 3hrs
     - wiki makes a table of contents automatically 
 
  
-
-insert a section header into an existing section. Header levels are defined by the number of “=” characters before and after the header text. Click on an edit link of this page to see example code. Once a page has more than two headings, the Wiki automatically creates a table of contents. You can adjust the position of the table of contents by typing the “magic word” _TOC_ somewhere on your page (Note: double underscore), you can also suppress having a table of contents created with _NOTOC_.
-
    
 
  
