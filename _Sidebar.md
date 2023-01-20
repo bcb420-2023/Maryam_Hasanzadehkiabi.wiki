@@ -1,9 +1,9 @@
 
-# **[Insights!](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Insights!)**
-
 
 # **Journals**
 - [Plagiarism](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Plagiarism-Journal)
+
+- [Insights!](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Insights!)
 
 - [Basic Course Prep](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Basic-Course-Prep)
 
