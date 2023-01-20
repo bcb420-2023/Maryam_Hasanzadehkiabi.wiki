@@ -65,8 +65,15 @@ Actual Time: 3hrs
 
 ## Chapter 3 - Course journal format
 - Header : header must have number (hard-code number so it doesn't change) 
+- Objective: what is it that you are trying to do 
+- estimate duration: write estimate time and the actual time it took 
+- Procedure: write how you are completing the objective, what you are doing, steps taken 
+    - write enough that you can later recreate what you were doing following these instructions and notes 
+- Results: record different data used, the link and changes that occurred. Record what is important for your future self to be able to reproduce the same results. 
 
-Overview Header Objective Estimate duration document conclusions new tasks further reading
+
+
+
 
 ## Chapter 4
 
