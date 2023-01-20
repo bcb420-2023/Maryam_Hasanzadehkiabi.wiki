@@ -37,7 +37,15 @@ Actual Time: 3hrs
     - use 5 tildes ~~~~~ to give only date/time
     - you can use HTML codes for special characters: &gt, &lt, &amp, &deg 
     - use <> to write in typewrite font: `Hello World!`
-    - to strike out a text use with <string>Hello World!</string>
+    - strike out a text use <string>Hello World!</string>
+    - use <sup> to superscripts 
+    - use <sub> to subscripts
+- namespaces:
+    - you can customized
+    - limit editing power to certain pages only
+
+
+
 
 - templates
     - if you enter {{lore}}
