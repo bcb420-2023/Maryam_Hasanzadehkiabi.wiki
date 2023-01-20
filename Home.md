@@ -7,17 +7,11 @@ Hi, I'm a student in the Bioinformatics and Computational Biology Specialist and
 ### All Journals:
 
 * [Plagiarism Journal](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Plagiarism-Journal)
-
 * [Journal Template](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Journal-Template)
-
 * [Insights!](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Insights!)
-
 * [R and Docker Set-up](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/R-and-Docker--Set-up): Initial Set-up
-
 * [Basic Course Prep](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Basic-Course-Prep)
-
 * [R Basics](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/R-Basics)
-
 * [Bioinfo Basics](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Bioinfo-Basics)
 
 
