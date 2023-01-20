@@ -8,6 +8,8 @@ Hi, I'm a student in the Bioinformatics and Computational Biology Specialist and
 
 * [Plagiarism Journal](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Plagiarism-Journal)
 
+* [Journal Template](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Journal-Template)
+
 * [Insights!](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Insights!)
 
 * [R and Docker Set-up](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/R-and-Docker--Set-up): Initial Set-up
