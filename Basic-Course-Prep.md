@@ -13,11 +13,11 @@ Actual Time: 3hrs
 
 ***
 
-## 1.1 - About
+## Chapter 1 - About
 - Original book created by Boris Steipe
 
 
-## 2.1 to 2.10 - Wiki-editing
+## Chapter 2 - Wiki-editing
 
 - using wiki as a course journal to document progress, tasks, questions and important things to remember 
 - creating pages adding to correct category in own user page 
@@ -63,7 +63,7 @@ Actual Time: 3hrs
 - use Namespaces to clearly specifiy different pages that follow the same pattern. For example if you have to use wiki for 2 courses you can determine which is for what by using [[User:/BCB420-Journal]], [[User:/BCB410-Journal]]. 
 
 
-## 3.1 to 3.12 - Course journal format
+## Chapter 3 - Course journal format
 - Header : header must have number (hard-code number so it doesn't change) 
 - Objective: what is it that you are trying to do 
 - estimate duration: write estimate time and the actual time it took 
@@ -97,7 +97,8 @@ Actual Time: 3hrs
 
 
 
-## 4.1 to 4.5 - Insights!
+## Chapter 4
+- Insights!
     - this is a separate journal go to [Insights!](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Insights!)
     - self-reflecting
     - what was important?
@@ -106,19 +107,18 @@ Actual Time: 3hrs
     
 
 
-## 5.1 to 5.9 - Plagiarism
+## Chapter 5
 - this is a separate journal go to [Plagiarism Journal](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Plagiarism-Journal)
     - Full Disclosure Policy
     - how to properly cite sources
    
-## 6.1 to 6.7 - Data Backup
-- 
+## Chapter 6
 
-## 7.1 to 7.15 - Netiquette
+## Chapter 7
 
-## 8.1 to 8.4 - Technical questions
+## Chapter 8
 
-## 9.1 to 9.9 - Bioinformatics Info
+## Chapter 9
 
 
 ***
