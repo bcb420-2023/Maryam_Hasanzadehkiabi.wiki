@@ -60,6 +60,7 @@ Actual Time: 3hrs
        ### Subsection 2
        #### Subsection 3
     - wiki makes a table of contents automatically 
+- to go back to previous version of page use Recent Changes special page: Special:Recentchanges
 
  
    
