@@ -7,9 +7,7 @@ Objectives:
 * Data backup practices 
 * Access to additional resources 
 
-Estimate Duration:
-Estimate Time: 2hrs
-Actual Time: 3hrs
+Time estimated: 2 h; taken 3 h; date started: 2023-01-11; date completed: 2023-01-20
 
 ***
 
