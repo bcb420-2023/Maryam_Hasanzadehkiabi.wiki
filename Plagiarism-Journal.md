@@ -1,10 +1,17 @@
 Plagiarism Journal 
-objective
-Time estimated: XXX h; taken XXX h; date started: 2017-MM-DD; date completed: 2017-MM-DD
-progress
 
+Objective:
+    - learn how to properly cite sources
+    - Learn about the Full Disclosure Policy
+    - how to avoid plagiarism
+
+Time estimated: 1 h; taken 1 h; date started: 2023-01-20; date completed: 2023-01-20
 
 Procedure
+
+**** If it’s not your own, new idea, it has a source.(1)****
+
+**** "All sources must be referenced.(1)****
 
 Results
 
@@ -17,56 +24,6 @@ references
 
 
 
-
-
-== (Example Journal Entry) Explore Cytoscape ==
-
-;Objective : 
-
-Time estimated: 2 h; taken 4 h; date started: 2017-09-16; date completed: 2017-09-18
-===Progress===
-
-;R code for a random network. : Cytoscape can read networks in [http://wiki.cytoscape.org/Cytoscape_User_Manual/Network_Formats#SIF_format SIF format]. Wrote the following code to generate N random nodes with random interactions and write them to file.
-
-My R code below ...
-N <- 15 # number of nodes nMin <- 1 # minimum number of edges nMax <- 5 # maximum number of edges OUT <- "myRandomSIF.txt"
-Create N random strings from three uppercase characters
-
-First make more than we need, because some might not be unique ...
-
-nodes <- character(2*N)
-
-set.seed(161803) for (i in 1:(2*N)) { nodes[i] <- paste0(sample(LETTERS, 1), sample(LETTERS, 1), sample(LETTERS, 1)) } set.seed(NULL)
-
-nodes <- unique(nodes) # throw away duplicates ... nodes <- nodes[1:N] # ... and keep only N
-
-Create SIF output
-
-mySIF <- character()
-
-set.seed(112358) for (myA in nodes) { # for each node for (i in 1:sample(nMin:nMax, 1)) { # for a random number of interactors ... myB <- sample(nodes, 1) # ... randomly choose interactor ... # ... create record and apend to mySIF mySIF <- c(mySIF, sprintf("%s\tpp\t%s", myA, myB)) # myA, "pp", myB # separated by tabs } } set.seed(NULL)
-
-write mySIF to file
-
-writeLines(mySIF, OUT)
-
-;Install Cytoscape : Straightforward installation of Cytoscape 3.5.1 from http://www.cytoscape.org/
-
-;Visualize and explore options *:Worked through an introductory tutorial from http://opentutorials.cgl.ucsf.edu/index.php/Tutorial:Introduction_to_Cytoscape_3.1-part2 Noteworthy: nodes can be coloured by attribute values. *:Loaded my own SIF file with the File → Import → Network → File option. Explored various layout options and visualization styles. Manually added nodes and edges with the options one gets when ctrl-clicking on the canvas.
-
-{{Vspace}}
-
-=== Conclusion and outlook===
-
-Creating layouts, applying styles, adding nodes and edges with Cytoscape seems straightforward and creates evocative images.
-Analyzing and interpreting the network needs more thought. Need to explore ideas and tools for network analysis next - e.g. clustering tools, enrichment tools, motif discovery ...
-Next: write some code to create attribute values for nodes, import the values, and have Cytoscape style the nodes accordingly.
-{{Vspace}}
-
-==Notes and References==
-
-{{Vspace}}
-
 [Category:BCB420-2023_Journal](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Category%3ABCH441-2019_Journal)
 
 {{CC-BY}}
@@ -76,4 +33,8 @@ References:
 Isserlin, R. (2020). BCB420 - Computational System Biology. Github.Io. https://bcb420-2023.github.io/General_course_prep/
 
 Steipe, B. (2022). R Basics. Github.Io. https://bcb420-2023.github.io/R_basics/ This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License.
+
+1 - https://bcb420-2023.github.io/General_course_prep/plagiarism.html
+
+
 This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License.
