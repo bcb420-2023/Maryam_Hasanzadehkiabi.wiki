@@ -1,25 +1,25 @@
-Plagiarism Journal 
+# Plagiarism Journal 
 
-Objective:
+## Objective:
     - learn how to properly cite sources
     - Learn about the Full Disclosure Policy
     - how to avoid plagiarism
 
-Time estimated: 1 h; taken 1 h; date started: 2023-01-20; date completed: 2023-01-20
+## Time estimated: 1 h; taken 1 h; date started: 2023-01-20; date completed: 2023-01-20
 
-Procedure
+## Procedure
 
-**** If it’s not your own, new idea, it has a source.(1)****
+**''If it’s not your own, new idea, it has a source.''**(1)
 
-**** "All sources must be referenced.(1)****
+**''All sources must be referenced.''**(1)
 
-Results
+## Results
 
-Conclusions
+## Conclusions
 
-Next Steps
+## Next Steps
 
-references 
+## references 
 
 
 
