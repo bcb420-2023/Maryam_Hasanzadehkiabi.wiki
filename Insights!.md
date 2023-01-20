@@ -1,5 +1,11 @@
-my insights 
-key things I want to remember
+Insights Template:
+====<Insight Title>====
+ 
+<context... >
+;<insight>
+:<date>
+ 
+{{Vspace}}
 
 
 
