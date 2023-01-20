@@ -54,11 +54,9 @@ Actual Time: 3hrs
     - you can create new categories using [[Category:BCB420-2023]]
     - do not add category tag
 - subsection:
-    - type subsection header and use =  to adjust size, more = makes it smaller example:
-       # Header
-       ##  Subsection 1 
-       ### Subsection 2
-       #### Subsection 3
+    - type subsection header and use =  to adjust size, more = makes it smaller 
+     
+     example: = Header,  ==  Subsection 1 ,  === Subsection 2
     - wiki makes a table of contents automatically 
 - to go back to previous version of page: go to the page and top left click on revision
 - use Namespaces to clearly specifiy different pages that follow the same pattern. For example if you have to use wiki for 2 courses you can determine which is for what by using [[User:/BCB420-Journal]], [[User:/BCB410-Journal]]. 
