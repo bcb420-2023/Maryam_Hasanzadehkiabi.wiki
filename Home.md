@@ -12,7 +12,7 @@ Hi, I'm a student in the Bioinformatics and Computational Biology Specialist and
 
 * [R and Docker Set-up](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/R-and-Docker--Set-up): Initial Set-up
 
-* [General Course Prep](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/General-Course-Prep)
+* [Basic Course Prep](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Basic-Course-Prep)
 
 * [R Basics](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/R-Basics)
 
