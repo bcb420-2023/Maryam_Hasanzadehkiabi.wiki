@@ -1,6 +1,20 @@
 
 # **Insights!**
 
+# **Journals**
+- Plagiarism 
+
+- Basic course prep
+
+- R and Docker set-up
+
+- Journal Template
+
+- R basics
+
+- Bioinfo Basics 
+
+
 # **Assignments**
 
 - Assignment 1
@@ -16,10 +30,5 @@
 - HW4
 - HW5 
 
-# **Journals**
-- Plagiarism 
 
-- Basic course prep
-
-- R basics
 
