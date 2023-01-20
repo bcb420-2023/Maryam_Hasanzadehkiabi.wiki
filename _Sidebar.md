@@ -1,4 +1,4 @@
-Assignments
+**# Assignments**
 
 - Assignment 1
 
@@ -6,14 +6,14 @@ Assignments
 
 - Assignment 3
 
-HomeWorks
+# **HomeWorks**
 - HW1
 - HW2
 - HW3 
 - HW4
 - HW5 
 
-Journals
+# **Journals**
 - Plagiarism 
 
 - Basic course prep
