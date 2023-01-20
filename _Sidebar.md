@@ -1,11 +1,22 @@
-Plagiarism 
+Assignments
 
-basic course prep
+- Assignment 1
 
-R basics
+- Assignment 2
 
-Assignment 1
+- Assignment 3
 
-Assignment 2
+HomeWorks
+- HW1
+- HW2
+- HW3 
+- HW4
+- HW5 
 
-Assignment 3
+Journals
+- Plagiarism 
+
+- Basic course prep
+
+- R basics
+
