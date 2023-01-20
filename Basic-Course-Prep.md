@@ -23,7 +23,7 @@ Actual Time: 3hrs
 - 2.3 Task 1 completed!
 - wikitext is not same as HTML, but can use
 - wikitext uses CSS style 
-- examples of text formatting:
+- Wiki Editing Basics:
     - to **emphasize** 
     - to break line <br> use
     - to link use [[link]]
@@ -43,6 +43,15 @@ Actual Time: 3hrs
 - namespaces:
     - you can customized
     - limit editing power to certain pages only
+    - you can use common prefixes for pages such as: User, Help, Talk, Template
+    - pages without a prefix are in the main space
+- categories:
+    - you can add categories to a page 
+    - you can create new categories using [[Category:BCB420-2023]]
+    - do not add category tag
+
+
+
 
 
 
