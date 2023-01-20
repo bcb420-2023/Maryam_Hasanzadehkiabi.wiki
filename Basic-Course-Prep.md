@@ -238,6 +238,21 @@ writeLines(mySIF, OUT)
 
 
 ## Chapter 4
+- Insights!
+    - self-reflecting
+    - what was important?
+    - important things I want to remember for next time
+    - 4.3 task 3 finished 
+- Insights template:
+
+====<Insight Title>====
+ 
+<context... >
+;<insight>
+:<date>
+ 
+{{Vspace}}
+
 
 ## Chapter 5
 
