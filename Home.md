@@ -29,3 +29,11 @@ Hi, I'm a student in the Bioinformatics and Computational Biology Specialist and
 * [HW3](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/HomeWork3)
 * [HW4](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/HomeWork4)
 
+
+
+ CC BY 4.0
+
+This work is licensed under a [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
+
+CC BY 4.0
+
