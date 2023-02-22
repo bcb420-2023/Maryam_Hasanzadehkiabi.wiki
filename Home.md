@@ -25,7 +25,7 @@ Hi, I'm a student in the Bioinformatics and Computational Biology Specialist and
 ### HomeWorks:
 
 * [HW1 - Creating own Docker](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/HomeWork1---Creating-own-Docker)
-* [HW2](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/HomeWork2)
+* [HW2 - Annotation Sources](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/HomeWork2---Annotation-sources)
 * [HW3](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/HomeWork3)
 * [HW4](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/HomeWork4)
 
