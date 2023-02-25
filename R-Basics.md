@@ -1,1 +1,35 @@
-Learning R basics
+## Notes on R Basics Unit 
+
+Objectives:
+* installing R, RStudio, Docker 
+* Getting started with GitHub 
+* introduction to R commands 
+
+Time estimated: 3 h; taken 5 h; date started: 2023-01-11; date completed: 2023-02-24
+
+***
+
+## Chapter 1 - About
+- download R -> make sure its right one for your system 
+- download RStudio -> make sure its right one for your system
+- or just download Docker 
+- using Docker helps with the ever changing and updates 
+- using Docker container allows you to reproduce your results in the exact environment anywhere (with the same packages, libraries, etc.) without having to do the manual work of checking to see if everything is the same set-up
+- using Docker allows you to test different versions and never losing the version that was working before 
+- use the corresponding Docker image for this course to run Assignments to make sure you get no errors when trying to get HTML notebook 
+- you can run multiple Docker containers at the same time 
+- a container is from an image of that instance that you create (you make images by giving instructions of what to include in it, an image is the set of instructions - the reciepe) 
+- you can make images from previous images and add to it 
+- you can make multiple containers using same image
+- Docker image - is reciepe + ingredients 
+- Docker container - is different dishes/food you make using the reciepe and ingredients 
+- Docker volumes - a filesystem that will keep everything in a container even after you delete the container, it "maps a drive on the host system to a drive on the container" - 1.8.3 Docker volumes from R Basics Unit 
+- 
+
+
+## Chapter 2 - Wiki-editing
+
+-  
+
+## References 
+- https://bcb420-2023.github.io/R_basics/
