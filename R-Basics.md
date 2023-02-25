@@ -40,11 +40,27 @@ docker run -e PASSWORD=changeit --rm \
 - to use the package and its functions you can:
 1) packagename::function/library(x)
 2) or you can load the libraries seperately: library(x)
+**- do task 1.12.1 exercise **
+- to help with finding what packages to use, use:
+if (! requireNamespace("sos", quietly=TRUE)) {
+    install.packages("sos")
+}
+library(help = sos)       # basic information
+browseVignettes("sos")    # available vignettes
+ 
+sos::findFn("moving average")
+
+- when installing packages use:
+if (! requireNamespace("seqinr", quietly = TRUE)) {
+    install.packages("seqinr")
+}
+
+**- do 1.14-1.23**
 
 
-
-## Chapter 2 - Wiki-editing
-
+## Chapter 2 
+use the console:
+- 
 -  
 
 ## References 
