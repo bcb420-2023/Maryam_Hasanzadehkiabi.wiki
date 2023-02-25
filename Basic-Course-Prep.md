@@ -7,7 +7,7 @@ Objectives:
 * Data backup practices 
 * Access to additional resources 
 
-Time estimated: 2 h; taken 3 h; date started: 2023-01-11; date completed: 2023-01-20
+Time estimated: 2 h; taken 4 h; date started: 2023-01-11; date completed: 2023-02-24
 
 ***
 
@@ -111,12 +111,31 @@ Time estimated: 2 h; taken 3 h; date started: 2023-01-11; date completed: 2023-0
     - how to properly cite sources
    
 ## Chapter 6
+- for data backup use: cloud backup, Time Machine for Mac OS X, hard-drive 
+- best to use multiple backup systems and to test retrieving the stored data to make sure it works by backing up the data you want and deleting the file from your computer and accessing the backedup version and opening again successfully.
+- FYI: i am using MAC so i will use Time Machine + iCloud Storage + external hard-drive
+
 
 ## Chapter 7
+- Network Etiquette
+- double check who your replying to (to all or prof only?)
+- be kind and respectful 
+- make a appropriate and insightfull subject line - be specific and on point 
+- if you have a question dont write it in reply to another question - make a new post 
+- before posting a question double check to see that its not been asked before
+- be clear about what your problem is and specify 
+- dont screenshot problem, just copy+paste the code and the error message you get 
+- only use screenshot when you have to show a picture not writen text code
+- use proper sentences and no texting-language shortcuts
+- mark your question/post as resolved 
+
 
 ## Chapter 8
+- ask good questions - give the R command and code
+- use MWE's (minimal working examples) 
 
 ## Chapter 9
+- completed Task 8+9+10 
 
 
 ***
