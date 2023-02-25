@@ -24,7 +24,23 @@ Time estimated: 3 h; taken 5 h; date started: 2023-01-11; date completed: 2023-0
 - Docker image - is reciepe + ingredients 
 - Docker container - is different dishes/food you make using the reciepe and ingredients 
 - Docker volumes - a filesystem that will keep everything in a container even after you delete the container, it "maps a drive on the host system to a drive on the container" - 1.8.3 Docker volumes from R Basics Unit 
-- 
+- Docker set-up on MacOS:
+- open terminal 
+- open Docker 
+- go to the folder you linked to git and the place you want keep all the stuff
+- run: 
+docker run -e PASSWORD=changeit --rm \
+  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
+  risserlin/bcb420-base-image:winter2023
+- go on web browser and search localhost8787, enter username: rstudio, password: changeit
+- to specifiy where you save a copy on your local machine add after /projects line 
+- created a rmd notebook on the localhost RStudio and found in my local machine too
+- packages:
+- need to install package 
+- to use the package and its functions you can:
+1) packagename::function/library(x)
+2) or you can load the libraries seperately: library(x)
+
 
 
 ## Chapter 2 - Wiki-editing
