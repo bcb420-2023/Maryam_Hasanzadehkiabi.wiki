@@ -1,6 +1,16 @@
+The version I submitted after deadline of Feb 21 after having worked more on it:
+A1 HTML (final): https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/blob/main/Assignment_1_final.html
+
+A1 .RMD (final) : https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/blob/main/Assignment_1_final.Rmd
+
+
+The version I submitted Feb 21:
+
 A1 HTML: https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/blob/main/A1.html
 
 A1 .RMD (final) : https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/blob/main/A1.Rmd
+
+My draft version:
 
 A1 RMD (draft 2- still not complete) : https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/blob/main/Assignment_1.Rmd
 
