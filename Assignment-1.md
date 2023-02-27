@@ -7,17 +7,16 @@ A1 RMD (draft 2- still not complete) : https://github.com/bcb420-2023/Maryam_Has
 # TITLE
 
 
-## Objective
-xxxxx 
 
-Estimated time: 
+Estimated time: 10 hrs
 
-Actual time: 
+Actual time: 30 hrs
 
 ## Procedure:
 [Dataset] (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166474)
-
-
+my dataset has bimodal density distribution, it is also a single cell analysis over 2 categories (cases vs. controls)
+I didn't know what R package to use for normalization since its a single cell
+I was confused on whether we do cleaning and mapping before or after normalization, but its before. so mapping is done on original data not the normalized data version
 
 
 
