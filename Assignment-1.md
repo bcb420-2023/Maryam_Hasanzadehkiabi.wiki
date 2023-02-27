@@ -16,9 +16,6 @@ My draft version:
 
 A1 RMD (draft 2- still not complete) : https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/blob/main/Assignment_1.Rmd
 
-# TITLE
-
-
 
 Estimated time: 10 hrs
 
