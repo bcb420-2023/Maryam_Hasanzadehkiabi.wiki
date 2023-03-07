@@ -1,30 +1,4 @@
 Insights Template:
-====<Insight Title>====
- 
-<context... >
-;<insight>
-:<date>
- 
-{{Vspace}}
-
-
-***
-
-[[Category:Insights!]]
-
-
-====<Insight Title>====
- 
-<context... >
-;<insight>
-:<date>
- 
-{{Vspace}}
-
-
-
-
-
 
 Objective
 
@@ -39,6 +13,7 @@ Results
 Conclusions
 
 Next Steps
+
 
 References
 
