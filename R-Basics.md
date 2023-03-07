@@ -9,7 +9,7 @@ Time estimated: 3 h; taken 5 h; date started: 2023-01-11; date completed: 2023-0
 
 ***
 
-## Chapter 1 - About
+## Chapter 1 About 
 - download R -> make sure its right one for your system 
 - download RStudio -> make sure its right one for your system
 - or just download Docker 
