@@ -1,9 +1,9 @@
 The version I submitted after deadline of Feb 21 after having worked more on it:
 
 
-A1 HTML (final): https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/blob/main/Assignment_1_final.html
+A1 HTML (final): https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/blob/main/Assignment%201/Assignment_1_final.html
 
-A1 .RMD (final) : https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/blob/main/Assignment_1_final.Rmd
+A1 .RMD (final) : https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/blob/main/Assignment%201/Assignment_1_final.Rmd
 
 
 The version I submitted Feb 21:
