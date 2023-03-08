@@ -55,6 +55,27 @@ if (! requireNamespace("seqinr", quietly = TRUE)) {
     install.packages("seqinr")
 }
 
+- exercise 1.12.1 solutions
+
+after running the following chunk the result is:
+
+> seqinr::words(3, c("A", "B", "C", "U"))
+
+
+ [1] "AAA" "AAB" "AAC" "AAU" "ABA" "ABB"
+ [7] "ABC" "ABU" "ACA" "ACB" "ACC" "ACU"
+[13] "AUA" "AUB" "AUC" "AUU" "BAA" "BAB"
+[19] "BAC" "BAU" "BBA" "BBB" "BBC" "BBU"
+[25] "BCA" "BCB" "BCC" "BCU" "BUA" "BUB"
+[31] "BUC" "BUU" "CAA" "CAB" "CAC" "CAU"
+[37] "CBA" "CBB" "CBC" "CBU" "CCA" "CCB"
+[43] "CCC" "CCU" "CUA" "CUB" "CUC" "CUU"
+[49] "UAA" "UAB" "UAC" "UAU" "UBA" "UBB"
+[55] "UBC" "UBU" "UCA" "UCB" "UCC" "UCU"
+[61] "UUA" "UUB" "UUC" "UUU"
+
+
+
 **- do 1.14-1.23**
 
 
