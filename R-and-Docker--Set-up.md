@@ -21,5 +21,14 @@ username: rstudio
 
 pass: changeit
 
+# To compile for assignments:
+1) open terminal
+2) go to work directory that i have saved the rmd notebook in
+3) double check that the current work directory is correct
+4) copy and paste this command in terminal:
+docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/name_of_rmd.Rmd',output_file='/home/rstudio/projects/name_of_html.html')" > processing_output_filename
+
+5) change the command above and delete > processing output filename 
+
 
 This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License.
