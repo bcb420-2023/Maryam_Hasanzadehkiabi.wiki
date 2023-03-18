@@ -7,7 +7,7 @@
 
 Time estimated: 1 h
 
-Time taken: 1 h 
+Time taken: 1.5 h 
 
 Date started: 2023-01-20
 
