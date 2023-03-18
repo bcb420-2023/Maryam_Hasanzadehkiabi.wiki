@@ -1,18 +1,38 @@
-Insights Template:
+#Insights:
 
-Objective
+#Objective: things I want to remember
 
-Estimated time:
+#Estimated time: working on continuously throughout the term 
 
-Actual time:
+# Opening Docker and RStudio in web browser: 
 
-Procedure
+1) open Terminal 
 
-Results
+2) open Docker 
 
-Conclusions
+3) input the following command in terminal:
+ docker run -e PASSWORD=changeit --rm -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2023
 
-Next Steps
+4) went to browser searched: localhistory8787 and entered:
+
+username: rstudio
+
+pass: changeit
+
+
+# To compile for assignments:
+1) open terminal
+
+2) go to work directory that i have saved the rmd notebook in
+
+3) double check that the current work directory is correct
+
+4) copy and paste this command in terminal: docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/name_of_rmd.Rmd',output_file='/home/rstudio/projects/name_of_html.html')" > processing_output_filename
+
+5) change the command above and delete > processing output filename
+
+
+
 
 
 References
