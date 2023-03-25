@@ -4,7 +4,7 @@ Hi, I'm a student in the Bioinformatics and Computational Biology Specialist and
 
 <hr>
 
-### All Journals:
+### Account set-up journals:
 
 * [Plagiarism Journal](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Plagiarism-Journal)
 * [Journal Template](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Journal-Template)
