@@ -134,6 +134,27 @@ ex. c(1,2,3) gives [1] 1 2 3
 ex. b <- c(22,33,44) gives a vector [1] 22  33   44
 ex. length(b) gives [1] 3
 ex. c <- 10 gives [1] 10
+ex. (d <- c(11,12,13,14,15)) gives [1] 11 12 13 14 15
+
+- if not all elements of a vector are same type it silently changes them to character 
+- head() gives the first element 
+- length() gives the last element index
+- tail() gives the last element 
+ex. d[1] gives [1] 11
+ex. head(d, 1) gives [1] 11 
+ex. d[length(d)] gives 15
+ex. 1:5 gives [1] 1 2 3 4 5
+ex. e[1:4] gives [1] 1 1 3 5 
+ex. f[4:1] gives [1] 5 3 1 1 
+
+- function seq() gives sequences 
+ex. seq(from=3, to=9, b=3) it gives [1] 3 6 9 
+
+ex. seq(3, 9, 3) it gives [1] 3 6 9 
+
+ex. minevec[seq(2, 6,2)] gives [1] 1 5 13 
+
+ex. (n <- -(1:4)) gives [1] -1 -2 -3 -4
 
 
 
