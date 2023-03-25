@@ -75,14 +75,68 @@ after running the following chunk the result is:
 [61] "UUA" "UUB" "UUC" "UUU"
 
 
-
-**- do 1.14-1.23**
+- completed tasks 1.14 to 1.23:
+- checked course folder i am working on a mac and my set up is /Users/Maryam/Documents/BCB420
+-  i linked my RStudio with Git
+-  when in RStudio web browser i set up working directory to mirror my desktop folder
 
 
 ## Chapter 2 
-use the console:
-- 
--  
+- the console and writing are different
+- in the console you can execute code typed directly by entering you dont have to run a chunk or script 
+- RNotebooks:
+* better than scripts
+* use this to create different formats of your work ( when you run and save it saves as .rmd and .HTML/.PDF/.docx
+* better and faster of running and getting your chunk runs results top to bottom by just running once 
+* you can access different version of your notebook to check progress and previous work 
+
+## Chapter 3
+- if need help with R use the help in R itself - R Help
+- if you need help with different functions use help("function")
+- you can also call help by typing: ?r"function"
+- if you need help with Errors try searching on google, stackoverflow, crossvalidated
+- you can also make a reproducible dataset by using dput() function and post that in the class discussion group
+
+
+## Chapter 4
+- math operators work the same
+- DO TASK 12 4.4 *********
+- variable <- aa
+- dont use variable names that are used by R
+- dont use variable names such as: col, row, head, hist use a more unique name instead
+
+
+## Chapter 5
+- scalar: single value
+ex. a <- 22
+length(a) is one
+a[1] you get 22
+a[2] you get NA
+this is actually a vector of only one element 
+ 
+- vectors: ordered sequence, same data type (all numbers, all strings, etc)
+- matrices: vectors with multiple data types
+- data frames: like spreadsheets 
+- lists: a group of items
+
+- Booleans: TRUE and FALSE have mode logical 
+- integers, floats and complex numbers have mode numeric
+- strings have mode character 
+
+- function mode() gives the mode of object
+- function typeof() gives the type of the object 
+- function class() gives the class the object belongs to
+
+- DO TASK 13 ****** 
+
+- function c() makes any element into a vector
+ex. c(1,2,3) gives [1] 1 2 3
+ex. b <- c(22,33,44) gives a vector [1] 22  33   44
+ex. length(b) gives [1] 3
+ex. c <- 10 gives [1] 10
+
+
+
 
 ## References 
 - https://bcb420-2023.github.io/R_basics/
