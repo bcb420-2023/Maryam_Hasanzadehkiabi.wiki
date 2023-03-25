@@ -156,6 +156,34 @@ ex. minevec[seq(2, 6,2)] gives [1] 1 5 13
 
 ex. (n <- -(1:4)) gives [1] -1 -2 -3 -4
 
+- you subset by name, boolean, etc 
+- DO TASK 14 **************
+
+- to remove first element of vector:
+( alpha <- minevect[-1])
+
+- to remove the last element of vector:
+(beta <- minevect[1:(length(minevect)-1)])
+
+- dimensional and matrices:
+ex. (alpha <-1:12) gives [1] 1 1 2 3 4 5 6 7 8 9 10 11 12
+ex. dim(alpha) <- c(2,6)
+ alpha
+gives divides the elements into 6 columns and 2 rows
+
+ex. dim(alpha) <- c(4,3)
+alpha
+gives the elements divided into 3 columns and 4 rows 
+
+ex. dim(alpha) <- c(2,2,3)
+alpha 
+gives the elements divided into 3 groups of 2 columns and 2 rows 
+
+- 2D matrix:
+- function nrow() and ncol() will give number of rows and columns 
+- dim(a)[1] is equal to nrow(a)
+- you can combine vectors by rows and columns using function rbind() , cbind()
+
 
 
 
