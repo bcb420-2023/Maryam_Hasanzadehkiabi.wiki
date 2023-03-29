@@ -247,7 +247,24 @@ objectInfo(your file name)
 
 ## Chapter 7 
 
-- 
+* do task 18 * -> completed!
+
+- to create a list use function list()
+
+- use $ to get to a cell thats defined already in the list
+
+* do task 19 * -> completed!
+
+- in list you can't all the data directly you have to go over all items using function apply()
+
+example:
+yourlist <- list()
+yourlist[["mmmm"]] <- mmmm
+apply(yourlist, function(x) { return(x$ori) })
+
+
+
+
 
 
 
