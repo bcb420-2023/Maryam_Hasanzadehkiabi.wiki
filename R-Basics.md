@@ -5,7 +5,7 @@ Objectives:
 * Getting started with GitHub 
 * introduction to R commands 
 
-Time estimated: 3 h; taken 5 h; date started: 2023-01-11; date completed: 2023-02-24
+Time estimated: 3 h; taken 12 h; date started: 2023-01-11; date completed: 2023-03-29
 
 ***
 
@@ -40,7 +40,7 @@ docker run -e PASSWORD=changeit --rm \
 - to use the package and its functions you can:
 1) packagename::function/library(x)
 2) or you can load the libraries seperately: library(x)
-**- do task 1.12.1 exercise **
+**- do task 1.12.1 exercise ** -> completed!
 - to help with finding what packages to use, use:
 if (! requireNamespace("sos", quietly=TRUE)) {
     install.packages("sos")
@@ -100,7 +100,7 @@ after running the following chunk the result is:
 
 ## Chapter 4
 - math operators work the same
-- DO TASK 12 4.4 *********
+- DO TASK 12 4.4 ********* -> completed!
 - variable <- aa
 - dont use variable names that are used by R
 - dont use variable names such as: col, row, head, hist use a more unique name instead
@@ -127,7 +127,7 @@ this is actually a vector of only one element
 - function typeof() gives the type of the object 
 - function class() gives the class the object belongs to
 
-- DO TASK 13 ****** 
+- DO TASK 13 ****** -> Completed!
 
 - function c() makes any element into a vector
 ex. c(1,2,3) gives [1] 1 2 3
@@ -157,7 +157,7 @@ ex. minevec[seq(2, 6,2)] gives [1] 1 5 13
 ex. (n <- -(1:4)) gives [1] -1 -2 -3 -4
 
 - you subset by name, boolean, etc 
-- DO TASK 14 **************
+- DO TASK 14 ************** -> Completed!
 
 - to remove first element of vector:
 ( alpha <- minevect[-1])
@@ -179,13 +179,81 @@ ex. dim(alpha) <- c(2,2,3)
 alpha 
 gives the elements divided into 3 groups of 2 columns and 2 rows 
 
+* for example:
+dim(c) gives dimension of vector
+dim(c)[4] gives the size of 4th dimension of c 
+
 - 2D matrix:
 - function nrow() and ncol() will give number of rows and columns 
 - dim(a)[1] is equal to nrow(a)
 - you can combine vectors by rows and columns using function rbind() , cbind()
+
+* DO TASK 15 ---> completed!
+
+## Chapter 6
+- data frame is how you read a file that you input
+- to read a data frame follow this:
+
+(name of file you want to read <- read.table(file.path("where it is"), sep="\t", header=TRUE, stringsAsFactors = FALSE) ) 
+
+* stringsAsFactors:
+
+when stringsAsFactors = TRUE --> all strings will be turned into factors 
+
+- to make column 1 as rownames:
+
+rownames(your file name) <- your file name[ ,1]
+now(your file name)
+
+
+ncol(your file name)
+
+objectInfo(your file name)
+
+
+- to make a entire row into a variable:
+
+x <- your file name[2, ]
+objectInfo(x)
+
+
+- to get information of one row only:
+your file name["first cell of that row", ]
+
+
+- to get info for one column only:
+your file name[ , 2]
+
+or 
+
+your file name[ , "first cell of that column]
+
+
+- to remove one row:
+your file name <- your file name[-2, ]
+objectInfo(your file name)
+
+
+- to add a row at the end of file:
+your file name <- bind(your file name, x)
+objectInfo(your file name) 
+
+
+- to add a new row:
+you file are <- bind(your file name, data.frame(Name = "namex", Size= #, Marker = "Amp", Ori = "pMB1", Sites = "... ", stringsAsFactors = FALSE))
+objectInfo(your file name)
+
+* do task 17 ** -> Completed!
+
+## Chapter 7 
+
+- 
+
+
 
 
 
 
 ## References 
 - https://bcb420-2023.github.io/R_basics/
+
