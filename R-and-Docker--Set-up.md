@@ -3,6 +3,7 @@
 ## R set-up
 
 1 installed R
+
 2 installed RStudio
 
 ## Docker set-up
@@ -32,3 +33,7 @@ docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/
 
 
 This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License.
+
+References
+
+https://bcb420-2023.github.io/R_basics/ 
