@@ -1,8 +1,8 @@
 HW4 - GSEA
 
-1. Procedure
+# Procedure
 
-1.1 Download required application and files
+##1.1 Download required application and files
 
 Gene Set Enrichment Analysis web tools have been used to perform GSEA preranked analysis. GSEA application was downloaded to local machine.
 
