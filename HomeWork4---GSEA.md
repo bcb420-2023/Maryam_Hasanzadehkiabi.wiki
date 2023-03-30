@@ -1,5 +1,9 @@
 # HW4 - GSEA
 
+Time estimated: 3 h; taken 5 h; date started: 2023-03-18; date completed: 2023-03-30
+
+
+
 # Procedure
 
 ## 1.1 Download required application and files
