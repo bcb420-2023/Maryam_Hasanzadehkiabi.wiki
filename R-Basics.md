@@ -263,6 +263,36 @@ yourlist[["mmmm"]] <- mmmm
 apply(yourlist, function(x) { return(x$ori) })
 
 
+## Chapter 8
+- subsetting and filtering 
+* Do task 20 --> Completed!
+- [[]] single item thats in the brakets
+- $ single item 
+examples:
+mydata[1,0]
+mydata[2,0]
+
+to get more than one row:
+mydata[c(1,2),]
+or 
+mydata[c(3,1),]
+or 
+mydata[c(1,2,1,2,1,2),]
+
+- to extract only columns 
+mydata[, 2]
+
+- to select rows and columns by their name
+ex. mydata[, "thename"]
+ex. mydata$thename
+
+- use function order() to sort values
+- use function grep() to get vectors 
+- you can replace objects"
+ex. (y <-mysample(1:10))
+y[4] <- 99
+
+
 
 
 
