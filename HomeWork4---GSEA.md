@@ -2,7 +2,7 @@ HW4 - GSEA
 
 # Procedure
 
-##1.1 Download required application and files
+## 1.1 Download required application and files
 
 Gene Set Enrichment Analysis web tools have been used to perform GSEA preranked analysis. GSEA application was downloaded to local machine.
 
@@ -16,7 +16,7 @@ Gene Set Enrichment Analysis web tools have been used to perform GSEA preranked 
 
 · Permutation was set to 1,000.
 
-1.2 Perform GSEA analysis
+## 1.2 Perform GSEA analysis
 
 · Run GSEA application
 
@@ -26,37 +26,40 @@ Gene Set Enrichment Analysis web tools have been used to perform GSEA preranked 
 
 · Set parameters
 
-2. Results and interpretation
+# Results and interpretation
 
-2.1. Explain the reasons for using each of the above parameters.
+## 2.1. Explain the reasons for using each of the above parameters.
 
-ü Gene set size would determine the number of potential false positive (if too large) and false negative (if too small) results. Therefore, it was set as max: 200 and min: 15 by conventional.
+- Gene set size would determine the number of potential false positive (if too large) and false negative (if too small) results. Therefore, it was set as max: 200 and min: 15 by conventional.
 
-ü Gene set was selected from Baderlab, since it is regularly updated.
+- Gene set was selected from Baderlab, since it is regularly updated.
 
-ü Gene expression set was selected from a pre ranked dataset.
+- Gene expression set was selected from a pre ranked dataset.
 
-2.2 What is the top gene set returned for the Mesenchymal sub type?
+## 2.2 What is the top gene set returned for the Mesenchymal sub type?
 
-2.2.1 How many genes in its leading edge?
+PICTURE!
+
+## 2.2.1 How many genes in its leading edge?
 
 147; including 83 core enrichment
 
-2.2.2 What is the top gene associated with this geneset?
+## 2.2.2 What is the top gene associated with this geneset?
 
 FBN1
 
-2.3 What is the top gene set returned for the Immunoreactive subtype?
+## 2.3 What is the top gene set returned for the Immunoreactive subtype?
 
-2.3.1 How many genes in its leading edge?
+PICTURE!
+
+## 2.3.1 How many genes in its leading edge?
 
 79; including 58 core enrichment
 
-2.3.2 What is the top gene associated with this geneset?
+## 2.3.2 What is the top gene associated with this geneset?
 
-PROCR
 
-References:
+## References:
 
 Subramanian A, Tamayo P, Mootha VK, Mukherjee S, Ebert BL, Gillette MA, Paulovich A, Pomeroy SL, Golub TR, Lander ES, Mesirov JP. Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A. 2005 Oct 25;102(43):15545-50. doi: 10.1073/pnas.0506580102. Epub 2005 Sep 30. PMID: 16199517; PMCID: PMC1239896.
 
