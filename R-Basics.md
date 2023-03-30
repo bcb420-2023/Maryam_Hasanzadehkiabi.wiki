@@ -291,6 +291,16 @@ ex. mydata$thename
 - you can replace objects"
 ex. (y <-mysample(1:10))
 y[4] <- 99
+y
+
+(y <- y[order(y)])
+
+* Do task 21 -> Completed!
+
+
+## Chapter 9
+- control structures (if, else, for, while)
+- from chpter 
 
 
 
