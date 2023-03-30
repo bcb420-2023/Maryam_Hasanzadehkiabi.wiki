@@ -37,8 +37,10 @@ Gene Set Enrichment Analysis web tools have been used to perform GSEA preranked 
 - Gene expression set was selected from a pre ranked dataset.
 
 ## 2.2 What is the top gene set returned for the Mesenchymal sub type?
+![IMAGE 2023-03-30 18:35:19](https://user-images.githubusercontent.com/85089679/228978990-17fc12a1-57fb-46b5-bc66-c2b81714e262.jpg)
 
-PICTURE!
+
+
 
 ## 2.2.1 How many genes in its leading edge?
 
@@ -50,13 +52,15 @@ FBN1
 
 ## 2.3 What is the top gene set returned for the Immunoreactive subtype?
 
-PICTURE!
+![IMAGE 2023-03-30 18:35:22](https://user-images.githubusercontent.com/85089679/228979015-64977420-d6f7-4ba5-a63d-e75d95a63d93.jpg)
+
 
 ## 2.3.1 How many genes in its leading edge?
 
 79; including 58 core enrichment
 
 ## 2.3.2 What is the top gene associated with this geneset?
+PROCR
 
 
 ## References:
