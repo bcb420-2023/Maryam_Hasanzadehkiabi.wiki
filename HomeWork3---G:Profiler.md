@@ -1,5 +1,7 @@
 # hw3
 
+Time estimated: 3 h; taken 4 h; date started: 2023-03-18; date completed: 2023-03-30
+
 ## 1. Procedure
 
 1.1 Download required file, and setting the application
