@@ -75,3 +75,5 @@ Reimand J, Kull M, Peterson H, Hansen J, Vilo J. g:Profiler--a web-based toolset
 Reimand J, Arak T, Vilo J. g:Profiler--a web server for functional interpretation of gene lists (2011 update). Nucleic Acids Res. 2011 Jul;39(Web Server issue):W307-15. doi: 10.1093/nar/gkr378. Epub 2011 Jun 6. PMID: 21646343; PMCID: PMC3125778.
 
 Reimand J, Arak T, Adler P, Kolberg L, Reisberg S, Peterson H, Vilo J. g:Profiler-a web server for functional interpretation of gene lists (2016 update). Nucleic Acids Res. 2016 Jul 8;44(W1):W83-9. doi: 10.1093/nar/gkw199. Epub 2016 Apr 20. PMID: 27098042; PMCID: PMC4987867.
+
+Steipe, B. Modified: Isserlin, R. (2020-01-02) BCB420 - Computational System Biology. Retrieved 2023-01-20 from: BCB420 Winter 2023 course materials
