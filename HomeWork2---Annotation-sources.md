@@ -42,6 +42,8 @@ Karagkouni D, Paraskevopoulou MD, Tastsoglou S, Skoufos G, Karavangeli A, Pierro
 
 Paraskevopoulou, M.D., Karagkouni, D., Vlachos, I.S. et al. microCLIP super learning framework uncovers functional transcriptome-wide miRNA interactions. Nat Commun 9, 3601 (2018). https://doi.org/10.1038/s41467-018-06046-y
 
+Steipe, B. Modified: Isserlin, R. (2020-01-02) BCB420 - Computational System Biology. Retrieved 2023-01-20 from: BCB420 Winter 2023 course material
+
 
 
  
