@@ -9,7 +9,10 @@ Procedure:
 - after having docker installed
 - create a new container specifically for this course and make a clone to add additional packages (DESeq2 and pheatmap) to 
 - create a new docker file using touch dockerfile
-- 
+- built and add to this image: "FROM risserlin/bcb420-base-image:winter2023" 
+- add the 2 packages to this docker image
+- using this I created a new rmd notebook 
+
 
 
 References
