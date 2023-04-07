@@ -13,7 +13,7 @@
 
 - [R Basics](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/R-Basics)
 
-- [Bioinfo Basics](https://github.com/bcb420-2023/Maryam_Hasanzadehkiabi/wiki/Bioinfo-Basics)
+
 
 
 # **Assignments**
