@@ -1,1 +1,0 @@
-learning bioinformatics basics 
